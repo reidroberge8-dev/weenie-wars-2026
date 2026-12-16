@@ -133,7 +133,7 @@ BIG_DAYS_BREAKDOWN = {}  # auto-filled by live-patch: {date: {player: count}}
 WEENIE_LOG = []  # auto-filled by live-patch: [{player, count, display_ts, sort_ts}] newest first
 RECORDS_SINGLE_DAY  = []  # auto-filled: [{player, count, date_display}] top 10 individual single-day
 RECORDS_SINGLE_WEEK = []  # auto-filled: [{player, count, week_display}] top 10 individual single-week
-BILLIONAIRE_DATA = [{'rank': 1, 'name': 'Elon Musk', 'worth_b': 929.5, 'delta_b': 0.0}, {'rank': 2, 'name': 'Jeff Bezos', 'worth_b': 370.4, 'delta_b': 0.0}, {'rank': 3, 'name': 'Mark Zuckerberg', 'worth_b': 225.8, 'delta_b': 0.0}, {'rank': 4, 'name': 'Larry Page', 'worth_b': 218.5, 'delta_b': 0.0}, {'rank': 5, 'name': 'Sergey Brin', 'worth_b': 201.2, 'delta_b': 0.0}]  # auto-filled by CI
+BILLIONAIRE_DATA = [{'rank': 1, 'name': 'Elon Musk', 'worth_b': 926.4, 'delta_b': -3.1}, {'rank': 2, 'name': 'Jeff Bezos', 'worth_b': 369.4, 'delta_b': -1.1}, {'rank': 3, 'name': 'Mark Zuckerberg', 'worth_b': 232.8, 'delta_b': 6.9}, {'rank': 4, 'name': 'Larry Page', 'worth_b': 221.0, 'delta_b': 2.5}, {'rank': 5, 'name': 'Sergey Brin', 'worth_b': 203.5, 'delta_b': 2.3}]  # auto-filled by CI
 NATHANS_URL   = "https://majorleagueeating.com/contests/1038"
 NATHANS_DATE  = "July 4, 2027"
 
