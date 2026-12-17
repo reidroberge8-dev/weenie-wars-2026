@@ -1,15 +1,15 @@
 {
   "csv_hash": "b59ea5db90ae161c7a68defaf3d85c7788820dac080607cccf00d40ffa258b48",
   "row_count": 187,
-  "updated": "2026-12-16T20:51:57.419680",
+  "updated": "2026-12-17T17:45:13.119450",
   "bill_day_start": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "values": {
-      "Elon Musk": 929528.152,
-      "Jeff Bezos": 370422.516,
-      "Mark Zuckerberg": 225840.266,
-      "Larry Page": 218467.138,
-      "Sergey Brin": 201170.335
+      "Elon Musk": 939533.132,
+      "Jeff Bezos": 377933.447,
+      "Mark Zuckerberg": 242903.077,
+      "Larry Page": 230237.73,
+      "Sergey Brin": 211980.738
     }
   },
   "odds": {
